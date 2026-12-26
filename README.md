@@ -1,16 +1,10 @@
-# Hello World! I'm Vitor 👋
+
+### Hello World! 👋
 
 Computer Engineering student at **UTFPR (Câmpus Pato Branco)**, focused on building solid foundations in software development, algorithms, and problem solving. Open to internship opportunities.
 
 ---
 
-### 📊 GitHub Stats
-
-![Vitor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Janzkovski03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Janzkovski03&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ### 🛠️ Tech & Tools
 
